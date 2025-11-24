@@ -14,6 +14,7 @@ input {
  box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
  transition: all 250ms;
  overflow: hidden;
+ overflow-y: hidden;
 }
 
 input::before {
@@ -36,5 +37,6 @@ input:hover {
 input:hover::before {
  width: 100%;
 }
+
 
 
